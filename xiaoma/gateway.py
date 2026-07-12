@@ -10,6 +10,7 @@ from http.server import HTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse
 from typing import Any
 
+from .console import safe_print
 from .kernel import XiaoMaKernel
 
 logger = logging.getLogger("xiaoma.gateway")
@@ -86,14 +87,14 @@ def run_server(kernel: XiaoMaKernel, host: str = "0.0.0.0", port: int = 8898):
     """启动 HTTP 服务"""
     GatewayHandler.kernel = kernel
     server = HTTPServer((host, port), GatewayHandler)
-    print(f"\n🐎 XiaoMa Agent Gateway: http://{host}:{port}")
-    print(f"   POST /chat    对话")
-    print(f"   POST /tool    执行工具")
-    print(f"   GET  /health  健康检查")
-    print(f"   GET  /tools   查看工具列表")
-    print(f"   GET  /stats   统计信息")
+    safe_print(f"\n🐎 XiaoMa Agent Gateway: http://{host}:{port}")
+    safe_print("   POST /chat    对话")
+    safe_print("   POST /tool    执行工具")
+    safe_print("   GET  /health  健康检查")
+    safe_print("   GET  /tools   查看工具列表")
+    safe_print("   GET  /stats   统计信息")
     try:
         server.serve_forever()
     except KeyboardInterrupt:
-        print("\n🛑 已停止")
+        safe_print("\n🛑 已停止")
         server.server_close()

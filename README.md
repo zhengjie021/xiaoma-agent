@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zhengjie021/xiaoma-agent/main/assets/logo.png" width="120" alt="XiaoMa Agent - 万能拔插AI Agent工具箱">
+  <img src="https://raw.githubusercontent.com/zhengjie021/xiaoma-agent/master/assets/logo.svg" width="120" alt="XiaoMa Agent - 万能拔插AI Agent工具箱">
 </p>
 
 <h1 align="center">🐎 XiaoMa Agent</h1>

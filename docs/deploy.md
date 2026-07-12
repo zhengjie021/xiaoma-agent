@@ -99,7 +99,7 @@ LOCAL_MODEL=qwen35-4b:latest
 OLLAMA_URL=http://localhost:11434
 
 # 备用 API 模型
-FALLBACK_API_KEY=sk-your-key
+FALLBACK_API_KEY=replace-with-your-api-key
 FALLBACK_MODEL=gpt-4o-mini
 FALLBACK_BASE_URL=https://api.openai.com/v1
 ```
@@ -267,7 +267,7 @@ docker run -d \
   -p 8898:8898 \
   -v ./plugins:/app/plugins \
   -v ./config.yaml:/app/xiaoma.yaml \
-  -e FALLBACK_API_KEY=sk-xxx \
+  -e FALLBACK_API_KEY=replace-with-your-api-key \
   zhengjie021/xiaoma-agent
 ```
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="XiaoMa Agent logo">
+  <rect width="240" height="240" rx="48" fill="#111827"/>
+  <circle cx="120" cy="120" r="72" fill="#f59e0b"/>
+  <path d="M76 137c9 22 26 34 51 34 22 0 39-9 51-27" fill="none" stroke="#111827" stroke-width="14" stroke-linecap="round"/>
+  <path d="M77 91c12-20 30-30 53-30 20 0 36 8 49 23" fill="none" stroke="#111827" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="94" cy="112" r="10" fill="#111827"/>
+  <circle cx="149" cy="112" r="10" fill="#111827"/>
+  <path d="M65 72l20-30 12 37M164 78l21-35 12 42" fill="none" stroke="#f59e0b" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

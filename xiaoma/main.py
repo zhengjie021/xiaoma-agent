@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 
 from .config import Config
+from .console import safe_print
 from .kernel import XiaoMaKernel
 from .plugin_loader import PluginLoader
 
@@ -31,7 +32,7 @@ def main():
 
     if args.cmd == "version":
         from . import __version__
-        print(f"XiaoMa Agent v{__version__}")
+        safe_print(f"XiaoMa Agent v{__version__}")
         return
 
     # 加载配置
@@ -46,11 +47,11 @@ def main():
     kernel = XiaoMaKernel(config=config, plugins=plugins)
 
     if args.cmd == "info":
-        print(f"🐎 XiaoMa Agent")
-        print(f"   工具: {len(plugins.all_tools)} 个")
+        safe_print("🐎 XiaoMa Agent")
+        safe_print(f"   工具: {len(plugins.all_tools)} 个")
         for t in plugins.all_tools:
-            print(f"     - {t.name}: {t.description}")
-        print(f"   插件: {list(plugins._plugins.keys())}")
+            safe_print(f"     - {t.name}: {t.description}")
+        safe_print(f"   插件: {list(plugins._plugins.keys())}")
         return
 
     if args.cmd == "serve":
@@ -59,7 +60,7 @@ def main():
         return
 
     if args.cmd == "chat":
-        print("🐎 XiaoMa Agent CLI 模式 (输入 exit 退出)")
+        safe_print("🐎 XiaoMa Agent CLI 模式 (输入 exit 退出)")
         while True:
             try:
                 user = input("\n> ")
@@ -70,7 +71,7 @@ def main():
             if not user.strip():
                 continue
             reply = kernel.chat(user, platform="cli")
-            print(">", reply)
+            safe_print(">", reply)
 
 
 if __name__ == "__main__":
