@@ -85,11 +85,22 @@ GET  /tools                            →  工具列表
 GET  /stats                            →  统计信息
 ```
 
+## 🟡 前端悬浮球
+
+配套的前端聊天组件 — 一行代码给你的网站加上 AI 悬浮球：
+
+```html
+<script src="https://your-domain.com/js/xiaoma.js"></script>
+<script>Xiaoma.init({ chatApi: '/chat', name: '小马' });</script>
+```
+
+详见 [`frontend/`](frontend/) 目录。
+
 ## 📁 项目结构
 
 ```
 xiaoma-agent/
-├── xiaoma/                  # 核心框架
+├── xiaoma/                  # 🧠 后端核心框架
 │   ├── __init__.py
 │   ├── main.py              # CLI 入口
 │   ├── kernel.py            # 六层内循环引擎
@@ -98,7 +109,10 @@ xiaoma-agent/
 │   ├── memory.py            # 记忆系统
 │   ├── plugin_base.py       # 插件基类
 │   └── plugin_loader.py     # 插件加载器
-├── plugins/                 # 示例插件包
+├── frontend/                # 🟡 前端悬浮球聊天组件
+│   ├── xiaoma.js            # 1260行独立组件
+│   └── README.md            # 接入文档
+├── plugins/                 # 后端示例插件包
 │   ├── system/              # 系统工具
 │   ├── file/                # 文件工具
 │   ├── web/                 # 网页工具
