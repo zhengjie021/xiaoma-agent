@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiaoma-agent"
+version = "1.0.0"
+description = "🐎 万能拔插 AI Agent 工具箱 — 六层内循环引擎 + 热插拔插件系统"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "zhengjie021"}]
+requires-python = ">=3.10"
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/zhengjie021/xiaoma-agent"
+Repository = "https://github.com/zhengjie021/xiaoma-agent.git"
+
+[project.scripts]
+xiaoma = "xiaoma.main:main"
+
+[tool.setuptools.packages.find]
+include = ["xiaoma*", "plugins*"]
+
+[tool.setuptools.package-data]
+xiaoma = ["py.typed"]
