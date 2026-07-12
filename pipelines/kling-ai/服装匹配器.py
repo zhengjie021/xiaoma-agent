@@ -704,8 +704,8 @@ def generate_outfit_pairs(db_path: str = None) -> List[Dict]:
 
 
 def generate_outfit_pairs_remote(
-    ssh_host: str = "ubuntu@81.70.233.90",
-    ssh_key: str = "/root/.ssh/keys/tencent.pem",
+    ssh_host: str = "user@YOUR_SERVER_IP",
+    ssh_key: str = "/path/to/your-ssh-key.pem",
     db_path: str = "/home/ubuntu/xinan-fashion/data/fashion.db"
 ) -> List[Dict]:
     """
