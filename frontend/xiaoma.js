@@ -3,7 +3,7 @@
  * 一行代码嵌入任何网站
  * 
  * Usage:
- *   <script src="https://nav.hunanningyuan.cloud/js/xiaoma.js"></script>
+ *   <script src="https://your-domain.com/js/xiaoma.js"></script>
  *   <script>
  *     Xiaoma.init({
  *       chatApi: '/api/xiaoma',

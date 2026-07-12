@@ -161,10 +161,11 @@ Xiaoma.init({
 
 | 文档 | 说明 | 
 |:-----|:------|
-| [📘 API 接口文档](docs/api.md) | 前后端通信协议，对接第三方系统 |
-| [🔌 插件开发指南](docs/plugin-dev.md) | 从入门到进阶，写插件的完整教程 |
-| [🚀 部署指南](docs/deploy.md) | Nginx/Docker/Systemd/HTTPS 全场景 |
-| [🟡 前端接入文档](frontend/README.md) | xiaoma.js 配置项和集成说明 |
+| 📘 [API 接口文档](docs/api.md) | 前后端通信协议，对接第三方系统 |
+| 🔌 [插件开发指南](docs/plugin-dev.md) | 从入门到进阶，写插件的完整教程 |
+| 🚀 [部署指南](docs/deploy.md) | Nginx/Docker/Systemd/HTTPS 全场景 |
+| 🟡 [前端接入文档](frontend/README.md) | xiaoma.js 配置项和集成说明 |
+| 🎨 [AI出图流水线](pipelines/kling-ai/README.md) | 可灵AI全自动生图系统（8个脚本） |
 
 ---
 
